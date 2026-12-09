@@ -1,19 +1,9 @@
-
 .programas {
-  padding: 30px;
+    padding: 20px;
+    background: #f4f4f4;
 }
 
-.programas h1 {
-  color: #174477;
-}
-
-.programa {
-  background: #f0f5fa;
-  padding: 15px;
-  margin: 15px 0;
-  border-radius: 8px;
-}
-
-.programa h2 {
-  color: #298cc0;
+.programas h1,
+.programas h2 {
+    color: #123c70;
 }

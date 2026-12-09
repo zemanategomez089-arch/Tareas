@@ -1,37 +1,26 @@
-
 import "./Inicio.css";
 
-const Inicio = () => {
-  return (
-    <div className="inicio">
-      <section className="banner">
-        <h1>Bienvenidos al Colegio Horizonte</h1>
-        <p>Más de 25 años formando niños y jóvenes con valores, ciencia y tecnología.</p>
-        <button>Inscríbete ahora</button>
-      </section>
+function Inicio() {
+    return (
+        <div className="inicio">
+            <h1>Bienvenidos al Colegio Horizonte</h1>
 
-      <section className="elegir">
-        <h2>¿Por qué elegirnos?</h2>
+            <p>
+                Somos una institución educativa que forma niños y jovenes   
+            </p>
 
-        <div className="tarjetas">
-          <div>
-            <h3>Docentes calificados</h3>
-            <p>Profesores con formación y experiencia.</p>
-          </div>
+            <h2>¿Por qué elegirnos?</h2>
 
-          <div>
-            <h3>Laboratorios modernos</h3>
-            <p>Espacios para aprender y experimentar.</p>
-          </div>
+            <h3>Buenos profesores</h3>
+            <p>Contamos con docentes preparados.</p>
 
-          <div>
+            <h3>Buena educación</h3>
+            <p>Enseñamos valores y conocimientos.</p>
+
             <h3>Formación integral</h3>
-            <p>Educación en valores, arte y deporte.</p>
-          </div>
+            <p>Aprendemos arte, deporte y tecnología.</p>
         </div>
-      </section>
-    </div>
-  );
-};
+    );
+}
 
 export default Inicio;

@@ -1,33 +1,29 @@
 
 .contacto {
-  padding: 30px;
+    padding: 20px;
+    background: #f4f4f4;
 }
 
-.contacto h1 {
-  color: #174477;
-}
-
+.contacto h1,
 .contacto h2 {
-  color: #298cc0;
-  margin-top: 25px;
+    color: #123c70;
+}
+
+.contacto form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
 }
 
 .contacto input,
 .contacto textarea {
-  display: block;
-  width: 100%;
-  max-width: 400px;
-  padding: 12px;
-  margin: 10px 0;
-  border: 1px solid #ccc;
-  border-radius: 5px;
+    padding: 10px;
 }
 
 .contacto button {
-  background: #174477;
-  color: white;
-  padding: 12px 20px;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
+    padding: 10px;
+    background: #123c70;
+    color: white;
+    border: none;
 }

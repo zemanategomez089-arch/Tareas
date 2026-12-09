@@ -1,37 +1,14 @@
-
 .inicio {
-  padding: 25px;
+    padding: 20px;
+    text-align: center;
+    background: #f4f4f4;
 }
 
-.banner {
-  background: #174477;
-  color: white;
-  padding: 50px 25px;
-  border-radius: 10px;
-  text-align: center;
+.inicio h1,
+.inicio h2 {
+    color: #123c70;
 }
 
-.banner button {
-  background: #ffc928;
-  border: none;
-  padding: 12px 20px;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-.elegir {
-  margin-top: 30px;
-}
-
-.tarjetas {
-  display: flex;
-  gap: 20px;
-}
-
-.tarjetas div {
-  background: white;
-  padding: 20px;
-  flex: 1;
-  border-radius: 8px;
-  box-shadow: 0 2px 6px #ccc;
+.inicio p {
+    font-size: 16px;
 }

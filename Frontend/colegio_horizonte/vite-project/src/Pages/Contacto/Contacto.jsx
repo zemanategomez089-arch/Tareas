@@ -2,26 +2,34 @@
 import "./Contacto.css";
 
 function Contacto() {
-  return (
-    <div className="contacto">
-      <h1>Contáctanos</h1>
-      <p>Estamos aquí para atenderte.</p>
+    return (
+        <div className="contacto">
+          <h1>Contáctanos</h1>
 
-      <h2>Información de contacto</h2>
-      <p>Dirección: Colegio Horizonte</p>
-      <p>Teléfono: 300 000 0000</p>
-      <p>Correo: contacto@colegiohorizonte.edu.co</p>
+          <p>Estamos para atenderte.</p>
 
-      <h2>Envíanos un mensaje</h2>
+          <h2>Información de contacto</h2>
 
-      <form>
-        <input type="text" placeholder="Nombre completo" />
-        <input type="email" placeholder="Correo electrónico" />
-        <textarea placeholder="Escribe tu mensaje"></textarea>
-        <button type="button">Enviar</button>
-      </form>
-    </div>
-  );
+          <p>Teléfono: 300 000 0000</p>
+          <p>Correo: colegiohorizonte@gmail.com</p>
+          <p>Dirección: Colombia</p>
+
+          <h2>Formulario de contacto</h2>
+
+          <form>
+              <label>Nombre:</label>
+              <input type="text" placeholder="Escribe tu nombre" />
+
+              <label>Correo:</label>
+              <input type="email" placeholder="Escribe tu correo" />
+
+              <label>Mensaje:</label>
+              <textarea placeholder="Escribe tu mensaje"></textarea>
+
+              <button type="submit">Enviar</button>
+          </form>
+      </div>
+    );
 }
 
 export default Contacto;

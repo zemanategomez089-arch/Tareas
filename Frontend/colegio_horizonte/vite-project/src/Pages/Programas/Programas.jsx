@@ -1,28 +1,20 @@
-
 import "./Programas.css";
 
 function Programas() {
-  return (
-    <div className="programas">
-      <h1>Nuestros Programas</h1>
-      <p>Ofrecemos una educación completa para nuestros estudiantes.</p>
+    return (
+        <div className="programas">
+            <h1>Nuestros Programas</h1>
 
-      <div className="programa">
-        <h2>Primaria</h2>
-        <p>Aprendizaje básico y formación en valores.</p>
-      </div>
+            <h2>Primaria</h2>
+            <p>Educación para niños.</p>
 
-      <div className="programa">
-        <h2>Secundaria</h2>
-        <p>Desarrollo de conocimientos y habilidades.</p>
-      </div>
+            <h2>Secundaria</h2>
+            <p>Formación para jóvenes.</p>
 
-      <div className="programa">
-        <h2>Media Técnica</h2>
-        <p>Preparación para la educación superior y el mundo laboral.</p>
-      </div>
-    </div>
-  );
+            <h2>Media Técnica</h2>
+            <p>Preparación para el futuro laboral.</p>
+        </div>
+    );
 }
 
 export default Programas;
