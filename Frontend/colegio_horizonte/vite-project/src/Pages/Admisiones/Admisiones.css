@@ -1,0 +1,16 @@
+
+.admisiones {
+  padding: 30px;
+}
+
+.admisiones h1 {
+  color: #174477;
+}
+
+.admisiones h2 {
+  color: #298cc0;
+}
+
+.admisiones li {
+  margin: 10px;
+}

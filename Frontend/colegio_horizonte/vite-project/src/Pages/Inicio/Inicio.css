@@ -1,0 +1,37 @@
+
+.inicio {
+  padding: 25px;
+}
+
+.banner {
+  background: #174477;
+  color: white;
+  padding: 50px 25px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.banner button {
+  background: #ffc928;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.elegir {
+  margin-top: 30px;
+}
+
+.tarjetas {
+  display: flex;
+  gap: 20px;
+}
+
+.tarjetas div {
+  background: white;
+  padding: 20px;
+  flex: 1;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px #ccc;
+}
